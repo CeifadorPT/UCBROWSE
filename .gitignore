@@ -1,0 +1,12 @@
+# runtime / private data — never commit
+profile/
+pages/
+threads/
+last.json
+state.json
+*.log
+
+# python
+__pycache__/
+*.pyc
+*.pyo
